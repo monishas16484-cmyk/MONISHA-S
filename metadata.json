@@ -1,0 +1,6 @@
+{
+  "name": "LegalAI",
+  "description": "AI-powered legal contract analysis, clause risk detection, interactive split-screen document viewer, executive reports, and intelligent legal Q&A assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
